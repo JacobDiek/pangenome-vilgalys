@@ -11,3 +11,7 @@
 *.gfa
 *.gbz
 *.hal
+
+# papers (PDFs stay local, not in git)
+papers/
+docs/HANDOFF.md
